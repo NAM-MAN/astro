@@ -1,5 +1,11 @@
 # astro
 
+## 5.16.12
+
+### Patch Changes
+
+- [#14607](https://github.com/withastro/astro/pull/14607) [`ee52160`](https://github.com/withastro/astro/commit/ee52160f3374f65d1a8cb460c1340172902313bc) Thanks [@simensfo](https://github.com/simensfo)! - Reintroduces css deduplication for hydrated client components. Ensures assets already added to a client chunk are not flagged as orphaned
+
 ## 5.16.11
 
 ### Patch Changes
